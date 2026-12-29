@@ -16,6 +16,11 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Check Package Lockfiles
+        run: |
+          XCODE_LOCKFILE="WaveLogMate.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved"
+          diff <(jq -S .pins Package.resolved) <(jq -S .pins "$XCODE_LOCKFILE") || { echo "::error::$XCODE_LOCKFILE does not match Package.resolved."; exit 1; }
+
       - name: Install Tools
         run: brew install git-cliff
 
