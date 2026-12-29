@@ -20,8 +20,8 @@ targets:
       path: Sources/WaveLogMate/Info.plist
       properties:
         CFBundleDisplayName: WaveLogMate
-        CFBundleShortVersionString: "1.2.2"
-        CFBundleVersion: "16"
+        CFBundleShortVersionString: "1.2.3"
+        CFBundleVersion: "17"
         LSMinimumSystemVersion: "14.0"
         LSUIElement: true
         NSAppTransportSecurity:

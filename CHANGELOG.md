@@ -5,6 +5,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.3] - 2026-12-29
+
+### CI/CD
+
+- Check that both package lockfiles match before a release
+
+### Fixed
+
+- Ship Sparkle 2.11.1 in release builds
+
+### Other
+
+- Bump github.com/sparkle-project/sparkle (#15)
+- Bump github.com/sparkle-project/sparkle (#13)
+
 ## [1.2.2] - 2026-09-30
 
 ### Other
